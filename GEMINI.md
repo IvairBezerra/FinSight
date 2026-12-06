@@ -51,21 +51,16 @@ Fluxo implementado em `FinSight.ipynb` (17 células):
 
 ### Configuração de ambiente
 ```bash
-python3 -m venv .venv
-source .venv/bin/activate
-pip install -r requirements.txt
+python3.11 -m venv .venv
+.venv/bin/pip install -r requirements.txt
 ```
 
 ### Execução do notebook
 ```bash
-# Abrir no Jupyter Notebook clássico
-jupyter notebook FinSight.ipynb
+.venv/bin/jupyter lab FinSight.ipynb
 
-# Ou abrir no JupyterLab
-jupyter lab
-
-# Executar todas as células via linha de comando (sem interface gráfica)
-jupyter nbconvert --to notebook --execute --inplace FinSight.ipynb
+# executa todas as células e grava uma cópia; FinSight.ipynb permanece intacto
+.venv/bin/jupyter nbconvert --to notebook --execute FinSight.ipynb --output FinSight.out.ipynb
 ```
 
 ### Testes e Linting
